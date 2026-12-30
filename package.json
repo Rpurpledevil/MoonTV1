@@ -68,7 +68,7 @@
     "@types/aria-query": "^5.0.4",
     "@types/he": "^1.2.3",
     "@types/jest": "^27.5.2",
-    "@types/node": "24.0.3",
+    "@types/node": ">=22",
     "@types/pako": "^2.0.4",
     "@types/react": "^18.3.18",
     "@types/react-dom": "^19.1.6",
